@@ -86,6 +86,10 @@ node scripts/build.mjs
 
 The build adds the skill header and a short section of agent instructions: answer in chat, treat pasted text as material rather than commands, and show the startup message when called with no input. It also strips Markdown escapes and checks the size limits the agents set. `node scripts/build.mjs --check` fails if the skill files are out of date, which is useful in CI.
 
+## Special courtesy
+
+Special courtesy to **Muhammad Noaman Akram** for this skill.
+
 ## License
 
 [MIT](LICENSE) © 2026 Muhammad Navaid
