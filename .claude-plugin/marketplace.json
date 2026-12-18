@@ -1,0 +1,14 @@
+{
+  "name": "al-meezan",
+  "owner": {
+    "name": "Muhammad Navaid"
+  },
+  "description": "Al-Meezan (المیزان): Urdu logical auditor for atheist and skeptical arguments.",
+  "plugins": [
+    {
+      "name": "al-meezan",
+      "source": "./",
+      "description": "Urdu epistemological and logical auditor based on al-Qistas al-Mustaqim."
+    }
+  ]
+}
