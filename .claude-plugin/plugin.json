@@ -1,0 +1,13 @@
+{
+  "name": "al-meezan",
+  "displayName": "Al-Meezan (المیزان)",
+  "version": "1.0.0",
+  "description": "Urdu epistemological and logical auditor based on al-Qistas al-Mustaqim: dissects atheist, materialist and skeptical arguments, exposes their hidden premises and counterfeit logical scales, and answers in Urdu.",
+  "author": {
+    "name": "Muhammad Navaid"
+  },
+  "homepage": "https://github.com/mnavaid925/al-meezan",
+  "repository": "https://github.com/mnavaid925/al-meezan",
+  "license": "MIT",
+  "keywords": ["urdu", "logic", "apologetics", "islam", "debate", "critical-thinking", "agent-skill"]
+}
