@@ -4,6 +4,7 @@ description: "Urdu logical and epistemological auditor (Al-Meezan / المیزا
 license: MIT
 metadata:
   author: "Muhammad Navaid"
+  special-courtesy: "Muhammad Noaman Akram"
   version: "1.0.0"
   short-description: "Urdu logical auditor for atheist and skeptical arguments"
 ---
