@@ -32,7 +32,7 @@ const DESCRIPTION =
 const SHORT_DESCRIPTION = 'Urdu logical auditor for atheist and skeptical arguments';
 
 // Credited in the skill's metadata so the credit travels with the installed folder.
-const SPECIAL_COURTESY = 'Muhammad Noaman Akram';
+const SPECIAL_THANKS = 'Muhammad Noaman Akram (original prompt) and Muhammad Navaid (skill conversion)';
 
 // Added to the prompt so it behaves well inside coding agents.
 const AGENT_NOTES = `<AGENT_ENVIRONMENT_NOTES>
@@ -88,7 +88,7 @@ function build() {
     'license: MIT',
     'metadata:',
     `  author: ${yaml(manifest.author?.name ?? '')}`,
-    `  special-courtesy: ${yaml(SPECIAL_COURTESY)}`,
+    `  special-thanks: ${yaml(SPECIAL_THANKS)}`,
     `  version: ${yaml(manifest.version)}`,
     `  short-description: ${yaml(SHORT_DESCRIPTION)}`,
     '---',
